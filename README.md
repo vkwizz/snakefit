@@ -49,7 +49,7 @@ Installation & Setup
 
 Clone the repository:
 
-git clone https://github.com/your-username/snakefit-app.git
+git clone https://github.com/vkwizz/snakefit.git
 cd snakefit-app
 
 
